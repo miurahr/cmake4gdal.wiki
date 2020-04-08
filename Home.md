@@ -2,20 +2,27 @@ Welcome to the cmake4gdal wiki!
 
 # What is cmake4gdal?
 
-# Agenda
+cmake4gdal is a project for GDAL developers. It helps developers to open GDAL project with recent
+IDEs(Integrated development encironment), such as Microosft Visual Studio, Jetbrains CLion and popular VSCode.
+It also improve a development experience with speed-up feature for build time, such as unity build,
+and compiler cache.
+Because CMake is a multi-platform, multi-backend system tool, so cmake4gdal provide single configuration
+scripts for all supported platforms.
 
-* What is CMake?
+# Index
 
-* How to deploy cmake scripts
+* [What is CMake?](wiki/What-is-CMake?)
 
-* Utilize IDEs(Integrated development environment)
+* [How to deploy cmake scripts](wiki/How-to-deploy-cmake-scripts)
 
-  - JetBrains CLion
+* [Utilize IDE](wiki/Utilize-IDE)
 
-  - Microsoft Visual Studio
+  - [JetBrains CLion](wiki/JetBrains-CLion)
 
-  - Apple XCode
+  - [Microsoft Visual Studio](wiki/Microsoft-Visual-Studio)
 
-  - VisualStudio Code
+  - [Apple XCode](wiki/Apple-XCode)
 
-* Limitations
+  - [VisualStudio Code](wiki/VisualStudio-Code)
+
+* [Limitations](wiki/Limitations)
