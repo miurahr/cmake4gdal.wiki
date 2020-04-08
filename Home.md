@@ -11,7 +11,7 @@ scripts for all supported platforms.
 
 # Index
 
-* [What is CMake?](wiki/What-is-CMake?)
+* [What is CMake?](wiki/What-is-CMake)
 
 * [How to deploy cmake scripts](wiki/How-to-deploy-cmake-scripts)
 
