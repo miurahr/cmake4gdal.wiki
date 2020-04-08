@@ -2,18 +2,20 @@ Welcome to the cmake4gdal wiki!
 
 # What is cmake4gdal?
 
-# What is CMake?
+# Agenda
 
-# How to deploy cmake scripts
+* What is CMake?
 
-# Utilize IDEs(Integrated development environment)
+* How to deploy cmake scripts
 
-## JetBrains CLion
+* Utilize IDEs(Integrated development environment)
 
-## Microsoft Visual Studio
+  - JetBrains CLion
 
-## Apple XCode
+  - Microsoft Visual Studio
 
-## VisualStudio Code
+  - Apple XCode
 
-# Limitations
+  - VisualStudio Code
+
+* Limitations
