@@ -24,6 +24,7 @@ Here is my configuration
 There is a recommended configuration is `-C ../cmake4gdal/configurations/full_drivers.cmake` which specify initial gdal configurations.
 
 
+[[images/CLion-settings-build-cmake.png]]
 
 
 
