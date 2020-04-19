@@ -20,21 +20,3 @@ cmake4gdal also support autotest suite runner.
 
  CMake (3.16 or later) support _Unity Build_ which speed up build process. GDAL is huge project and this speedup gives developers to reduce wait time.
 
-
-# Details
-
-* [What is CMake?](wiki/What-is-CMake)
-
-* [How to deploy cmake scripts](wiki/How-to-deploy-cmake-scripts)
-
-* Utilize IDE
-
-  - [JetBrains CLion](wiki/JetBrains-CLion)
-
-  - [Microsoft Visual Studio](wiki/Microsoft-Visual-Studio)
-
-  - [Apple XCode](wiki/Apple-XCode)
-
-  - [VisualStudio Code](wiki/VisualStudio-Code)
-
-* [Limitations](wiki/Limitations)
