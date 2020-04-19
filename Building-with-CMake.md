@@ -25,20 +25,12 @@ and will generate files for a variety of build systems.
 
 CMake build script for GDAL supports and tested following targets for both 64bit and 32bit OSes.
 
-- Windows (Visual Studio 2015, Visual Studio 2017)
+- Windows (Visual Studio 2017, Visual Studio 2019)
 - Windows (MSYS2/Mingw, Cygwin)
 - Windows cross build on Linux (mingw-w64)
-- Linux (GNU make or Ninja with GCC 4.8+, Clang 3.8+)
+- Linux (GNU make or Ninja with GCC 5.3+, Clang 3.8+)
 - Mac OS X (XCode 8+)
 - Android (Android NDK and Ninja on Linux)
-- iOS (XCode 8+) (not tested yet)
-
-CMake build script for GDAL tested with following IDEs
-for editing source codes and build scripts,
-
-- JetBrains CLion
-- VSCode with CMake addon
-- Visual Studio 2017
 
 
 Requirements for building with CMake
@@ -51,15 +43,9 @@ Requirements for building with CMake
 CMake versions and limitations
 ------------------------------
 
-- 3.5.0: Ubuntu 14.04(LTS) has `cmake3` package.
-  Minimum for GDAL project.
+- 3.10.0: Ubuntu 18.04(LTS) bundles CMake 3.10.1, which is minimum required version.
 
-- 3.7.1: Minimum for android build.
-
-- 3.9.2: Minimum for android SDK r16+.
-
-- 3.12.0: Introduce `<package>_ROOT` variable and environment
-  variables to configure 3rd-party libraries.
+- 3.12.0: Introduce `<package>_ROOT` variable and environment variables to configure 3rd-party libraries.
 
 
 Using CMake
@@ -95,11 +81,10 @@ $ cmake --build . --target quicktest
 $ cmake --build . --target autotest
 ```
 
-If you want to see output as same behavior as original autotest,
-you can run `autotest-compat` target.
 When you build with ninja,
 you can run `$ ninja quicktest` instead of `cmake` command.
 Also `$ make quicktest` when configure to generate for GNU make.
+
 
 CMake options
 -------------
@@ -125,13 +110,6 @@ There are several options to specify behavior while generation.
 * Python_LOOKUP_VERSION: specify minimum version to build with.
 
 
-Build Configuraitions
-=====================
-
-Build configuration is brings build to build as cache.
-See Appendix.
-
-
 Build targets
 =============
 
@@ -144,8 +122,6 @@ Build targets
 - apps: build utility applications
 
 - python_bindings
-
-- php_bindings
 
 - perl_bindings
 
@@ -164,9 +140,11 @@ Build targets
 
 - test_misc
 
+
 ### fuzzers
 
 - fuzzers: build fuzzers programs and data
+
 
 ### misc utilities
 
@@ -199,6 +177,7 @@ Build targets
 - testparser
 
 - test_load_virtual_ogr
+
 
 Appendix
 ========
@@ -386,23 +365,3 @@ Configuration parameters
 - GDAL_ENABLE_FRMT_GRASS
 - OGR_ENABLE_GRASS
 
-### Language bindings
-
-There are 5 language bindings are integrated into gdal source tree.
-
-- SWIG_PYTHON: python bindings, default ON, it is required to run autotest
-
-  * Python_FIND_VIRTUALENV=ONLY  to find python from venv
-    please activate venv before running cmake or
-    provide environment VIRTUAL_ENV for cmake
-  
-  * GDAL_SWIG_REGENERATE_PYTHON:  Generate python source with SWIG.
-  
-
-- SWIG_CSHARP: c# bindings built by .NET or MONO
-
-- SWIG_PHP: PHP bindings
-
-- SWIG_JAVA: Java bindings as JNI
-
-- SWIG_PERL: Perl bindings.
